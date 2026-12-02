@@ -21,8 +21,10 @@ A clear and concise description of what you expected to happen.
 If applicable, add screenshots to help explain your problem.
 
 **Version**
-Please state what version of Project-Beta+ you are currently using:
+Please state what version of Project-Beta+ you are currently using.
 
+**Logs**
+If Applicable, please attach crash_client.txt and crash_server.txt located in the mod's `bin` folder.
 
 **Additional context**
 Add any other context about the problem here.
